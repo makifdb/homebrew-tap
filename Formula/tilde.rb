@@ -23,7 +23,7 @@ class Tilde < Formula
   end
 
   def install
-    bin.install Dir["*/tilde"].first
+    bin.install Dir["*/tilde"].first || "tilde"
   end
 
   test do
