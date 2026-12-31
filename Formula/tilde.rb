@@ -7,18 +7,18 @@ class Tilde < Formula
   on_macos do
     on_arm do
       url "https://github.com/makifdb/tilde/releases/download/v0.2.0/tilde-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "a7489b13d279fcb5ba5f0d1f452e858d8c9d87dce49a94e19942e07e221528c6"
+      sha256 "33d73336d9e2972a62d78b5a90d29434244d7ad78174842beb0472617237bb39"
     end
     on_intel do
       url "https://github.com/makifdb/tilde/releases/download/v0.2.0/tilde-0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "79d5d2a6b09c221615123fc9adc0b4d05f2f13b48959b0ffc6f6fa3fcef472f0"
+      sha256 "b04dc2eacf5a09c41a350306346ff0ffa74d213bc713246ca64cc3acaae61a9f"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/makifdb/tilde/releases/download/v0.2.0/tilde-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3832dbb92bd0814d0533021fcac48d4d738c29ed3fbac9d660c67d943ed326e6"
+      sha256 "9a5808c821f043df1b03ecb2e2389b7a32af19333db51499841a7185c897372f"
     end
   end
 
