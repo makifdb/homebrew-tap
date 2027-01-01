@@ -1,24 +1,24 @@
 class Tilde < Formula
   desc "Small, safe Rust coding agent for the terminal"
   homepage "https://github.com/makifdb/tilde"
-  version "0.2.1"
+  version "0.2.2"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/makifdb/tilde/releases/download/v0.2.1/tilde-0.2.1-aarch64-apple-darwin.tar.gz"
-      sha256 "f7f4d87976d333cab9f90efe7111e9ed71b0f35519a72e2f3b6f9785e92639a6"
+      url "https://github.com/makifdb/tilde/releases/download/v0.2.2/tilde-0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "96da9c249daa3e8c7b8e82c100fc491f87238e73c6ea359b13c1d473ffcb9720"
     end
     on_intel do
-      url "https://github.com/makifdb/tilde/releases/download/v0.2.1/tilde-0.2.1-x86_64-apple-darwin.tar.gz"
-      sha256 "7afba56ad0a51104cea65f9703402d4ace17405ed50ea96228dada57160515fe"
+      url "https://github.com/makifdb/tilde/releases/download/v0.2.2/tilde-0.2.2-x86_64-apple-darwin.tar.gz"
+      sha256 "5eca98afde4e15a5d37f45b7c41a1af136825bc23b594bed63e15d9898ec2462"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/makifdb/tilde/releases/download/v0.2.1/tilde-0.2.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "0b0e6fcc6f9bf076b595dad9a1ab3a602c22a5dd5535f8c793b0b0ae331839b9"
+      url "https://github.com/makifdb/tilde/releases/download/v0.2.2/tilde-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "df38a7ccb0439c494d22b9fa9bf822c87d9b3f6a81b309b33df8e34fc251e69e"
     end
   end
 
